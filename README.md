@@ -22,7 +22,7 @@ This project contains the campaign report application and related sync utilities
    python app.py
    ```
 
-## Notes
+## Output 
 
-- Keep credentials in the `credentials/` folder and avoid committing sensitive files.
-- Review `.gitignore` before committing.
+
+
